@@ -3,6 +3,19 @@
 ![release](https://img.shields.io/github/v/release/JustDeax/ComposeStopwatch.svg)
 ![minSdk](https://badgen.net/static/minSdk/26/yellow)
 
+> [!WARNING]
+> **This project is no longer maintained.** Switch to [**Compose Clock**](https://github.com/JustDeax/ComposeClock) — a full-featured clock app that includes everything from Compose Stopwatch, fixes most of its bugs, and runs reliably.
+>
+> **[Download latest release](https://github.com/JustDeax/ComposeClock/releases/latest)** · [Official page](https://github.com/JustDeax/ComposeClock)
+
+<div align="center">
+  <a href="https://github.com/JustDeax/ComposeClock/releases/latest">
+    <img alt="Get Compose Clock on GitHub" src="https://i.ibb.co.com/16WW8Rm/get-it-on-github.png" width="200" />
+  </a>
+</div>
+
+---
+
 <div align="center">
     <img src="./app/src/main/ic_launcher-playstore.png" width="128" height="128" style="display: block; margin: 0 auto"/>
     <h1>Compose Stopwatch</h1>
